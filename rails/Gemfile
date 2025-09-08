@@ -2,7 +2,19 @@ source "https://rubygems.org"
 
 ruby "3.4.5"
 
-gem "rails", "~> 8.0.0"
+gem "rails", "~> 8"
+# Use postgresql as the database for Active Record
+gem "pg"
+
+# Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
+gem "rubocop-rails-omakase", require: false
+
+# Use the database-backed adapters for Rails.cache, Active Job, and Action Cable
+gem "solid_cable"
+gem "solid_cache"
+gem "solid_queue"
+# Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
+gem "thruster", require: false
 
 gem "apnotic"
 gem "bcrypt", "~> 3.1.7"
@@ -14,12 +26,26 @@ gem "jbuilder"
 gem "noticed"
 gem "propshaft"
 gem "puma", ">= 5.0"
-gem "sqlite3", "~> 2.1"
 gem "stimulus-rails"
 gem "turbo-rails"
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 group :development do
+  # Document schema in models
+  gem "annotaterb", require: false
+  gem "benchmark", "= 0.4.0"
+  # Better error page for development
+  gem "better_errors"
+  # Binding of caller for better_errors
+  gem "binding_of_caller"
+  # Lint ERB files
+  gem "erb_lint", require: false
   gem "debug", platforms: %i[mri windows], require: "debug/prelude"
+  # Code quality analysis
+  gem "rails_best_practices", require: false
+  # Ruby language server protocol implementation for editors/IDEs
+  gem "ruby-lsp", require: false
+  gem "ruby-lsp-rails", require: false
+  # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
 end

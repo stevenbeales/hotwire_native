@@ -1,0 +1,3 @@
+inherit_gem:
+  # Omakase Ruby styling for Rails
+  rubocop-rails-omakase: rubocop.yml
