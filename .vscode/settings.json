@@ -1,5 +1,273 @@
 {
-  "cSpell.words": [
-    "apnotic"
-  ]
+  "autoHide.autoHidePanel": false,
+  "breadcrumbs.enabled": true,
+  "chat.agent.enabled": true,
+  "chat.extensionTools.enabled": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.maxComputationTime": 10000,
+  "diffEditor.renderSideBySide": false,
+  "editor.accessibilitySupport": "off",
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.cursorWidth": 5,
+  "editor.cursorBlinking": "solid",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.emptySelectionClipboard": false,
+  "editor.fontLigatures": true,
+  "editor.fontSize": 12,
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.guides.bracketPairsHorizontal": false,
+  "editor.guides.bracketPairs": true,
+  "editor.largeFileOptimizations": true,
+  "editor.lightbulb.enabled": "off",
+  "editor.linkedEditing": true,
+  "editor.minimap.enabled": false,
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  "editor.rulers": [160],
+  "editor.snippetSuggestions": "top",
+  "editor.suggest.insertMode": "replace",
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.tabCompletion": "on",
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "editor.wordWrapColumn": 160,
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.excludeLanguages": ["markdown"],
+  "emmet.showSuggestionsAsSnippets": true,
+  "emmet.showExpandedAbbreviation": "inMarkupAndStylesheetFilesOnly",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "erb": "html",
+    "ruby": "html"
+  },
+  "emmet.syntaxProfiles": {
+    "html": {
+      "attr_quotes": "double"
+    },
+    "jsx": {
+      "self_closing_tag": true
+    },
+    "erb": {
+      "attr_quotes": "double",
+      "self_closing_tag": true
+    }
+  },
+  "explorer.confirmDragAndDrop": false,
+  "explorer.autoRevealExclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/vendor": true
+  },
+  "extensions.ignoreRecommendations": false,
+  "files.associations": {
+    "CHANGELOG": "markdown",
+    "README": "markdown",
+    "*.cfg": "ini",
+    "*.dproj": "xml",
+    "*.dof": "ini",
+    ".env.*": "dotenv",
+    "*.inc": "pascal",
+    "*.groupproj": "xml",
+    ".prettierrc": "json",
+    ".sequelizerc": "javascript",
+    ".stylelintrc": "json",
+    "*.psc": "pascal",
+    "*.tsx": "typescriptreact",
+    "*.css": "tailwindcss"
+  },
+  "files.autoSave": "afterDelay",
+  "files.eol": "\n",
+  "files.exclude": {
+    "build/": true,
+    "Build/": true,
+    "Library/": true,
+    "library/": true,
+    "obj/": true,
+    "Obj/": true,
+    "Packages": true,
+    "ProjectSettings/": true,
+    "temp/": true,
+    "Temp/": true,
+    "tmp/": true,
+    "UIElementsSchema": true,
+    "UMotionData": true,
+    "**/*.~ddp": {
+      "when": "$(basename).pas"
+    },
+    "**/*.~dfm": {
+      "when": "$(basename).pas"
+    },
+    "**/*.~pas": {
+      "when": "$(basename).pas"
+    },
+    "**/*.3ds": true,
+    "**/*.3DS": true,
+    "**/*.app": true,
+    "**/*.asset": true,
+    "**/*.build": true,
+    "**/buildfre.*": true,
+    "**/buildchk.*": true,
+    "**/*.class": true,
+    "**/.classpath": true,
+    "**/*.collabignore": true,
+    "**/*.csproj": true,
+    "**/*.cubemap": true,
+    "**/*.dcr": {
+      "when": "$(basename).pas"
+    },
+    "**/*.dfm": {
+      "when": "$(basename).pas"
+    },
+    "**/*.dll": true,
+    "**/*.dof": {
+      "when": "$(basename).dpk"
+    },
+    "**/.DS_Store": true,
+    "**/*.err": true,
+    "**/*.evt": true,
+    "**/*.exe": true,
+    "**/.factorypath": true,
+    "**/*.fbx": true,
+    "**/*.FBX": true,
+    "**/*.fmx": {
+      "when": "$(basename).pas"
+    },
+    "**/*.flare": true,
+    "**/*.gif": true,
+    "**/*.git": true,
+    "**/*.ico": true,
+    "**/*.identcache": {
+      "when": "$(basename).dpr"
+    },
+    "**/*.jar": true,
+    "**/*.jpg": true,
+    "**/*.jpeg": true,
+    "**/*.lxo": true,
+    "**/*.LXO": true,
+    "**/*.log": true,
+    "**/*.ma": true,
+    "**/*.MA": true,
+    "**/*.mat": true,
+    "**/*.meta": true,
+    "**/*.mid": true,
+    "**/*.midi": true,
+    "**/*.mixer": true,
+    "**/*.obj": true,
+    "**/*.OBJ": true,
+    "**/*.prefab": true,
+    "**/.project": true,
+    "**/*.psd": true,
+    "**/*.rec": true,
+    "**/.settings": true,
+    "**/*.sln": true,
+    "**/*.tga": true,
+    "**/*.tif": true,
+    "**/*.tiff": true,
+    "**/*.unity": true,
+    "**/*.used": {
+      "when": "$(basename).dpr"
+    },
+    ".vs/": true,
+    "**/*.wav": true
+  },
+  // Configure paths or glob patterns to exclude from file watching.
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/*/**": true,
+    "**/vendor/*/**": true,
+    "**/.hg/store/**": true,
+    "**/tmp/**": true
+  },
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "git.allowForcePush": true,
+  "git.allowNoVerifyCommit": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.ignoreRebaseWarning": true,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": true,
+    "scminput": false,
+    "cc": false,
+    "cu": false,
+    "env": false,
+    "gitignore": false,
+    "gitattributes": false,
+    "gitmodules": false,
+    "gitconfig": false,
+    "dockerfile": false
+  },
+  "html.format.enable": true,
+  "html.format.wrapLineLength": 160,
+  "html.format.wrapAttributes": "auto",
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "keyboard.touchbar.enabled": false,
+  "less.validate": false,
+  "scss.validate": false,
+  "[ruby]": {
+    "editor.defaultFormatter": "Shopify.ruby-lsp", // Use the Ruby LSP as the default formatter
+    "editor.formatOnSave": true, // Format files automatically when saving
+    "editor.tabSize": 2, // Use 2 spaces for indentation
+    "editor.insertSpaces": true, // Use spaces and not tabs for indentation
+    "editor.semanticHighlighting.enabled": true, // Enable semantic highlighting
+    "editor.formatOnType": true // Enable formatting while typing
+  },
+  "ruby.rubocop.autocorrectOnSave": false,
+  "ruby.rubocop.onSave": true,
+  "ruby.rubocop.useBundler": true,
+  "ruby.rubocop.executePath": "~/.local/share/mise/installs/ruby/latest/bin/",
+  "ruby.rubocop.hideDisableSuggestions": true,
+  "rubyLsp.erbSupport": true,
+  "rubyLsp.rubyExecutablePath": "~/.local/share/mise/installs/ruby/latest/bin/",
+  "rubyLsp.rubyVersionManager": {
+    "type": "none"
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    ".build/**": true,
+    "out*/**": true,
+    "i18n/**": true,
+    "extensions/**/out/**": true,
+    "*.min.js": true,
+    "**/tmp": true
+  },
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.fontSize": 12,
+  "terminal.integrated.fontWeight": "normal",
+  "terminal.integrated.lineHeight": 1.6,
+  "terminal.integrated.sendKeybindingsToShell": true,
+  "typescript.validate.enable": false,
+  "typescript.format.enable": false,
+  "typescript.check.npmIsInstalled": false,
+  "typescript.suggest.enabled": false,
+  "typescript.preferences.includePackageJsonAutoImports": "off",
+  "window.title": "${rootPath}${separator}${appName}",
+  "window.zoomLevel": 0,
+  "workbench.editor.showTabs": "multiple",
+  "workbench.quickOpen.preserveInput": true,
+  "workbench.startupEditor": "none",
+  "[markdown]": {
+    "editor.formatOnSave": true,
+    "editor.renderWhitespace": "all",
+    "editor.quickSuggestions": {
+      "other": "on",
+      "comments": "on",
+      "strings": "on"
+    },
+    "editor.acceptSuggestionOnEnter": "on"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  }
 }

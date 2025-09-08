@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Extension",
+      "type": "shell",
+      "command": "yarn run build",
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      "label": "Build Extension (Watch)",
+      "type": "shell",
+      "isBackground": true,
+      "command": "yarn run build-watch",
+      "problemMatcher": ["$tsc-watch"]
+    },
+    {
+      "label": "Bundle Extension (Watch)",
+      "type": "shell",
+      "isBackground": true,
+      "command": "yarn run bundle-watch",
+      "dependsOn": ["Build Extension (Watch)"],
+      "problemMatcher": [
+        {
+          "source": "esbuild",
+          "applyTo": "closedDocuments",
+          "severity": "error",
+          "fileLocation": "relative",
+          "pattern": [
+            {
+              "regexp": "> (.*?):([0-9]+):([0-9]+): (warning|error): (.+)$",
+              "file": 1,
+              "line": 2,
+              "column": 3,
+              "severity": 4,
+              "message": 5
+            }
+          ],
+          "background": {
+            "activeOnStart": true,
+            "beginsPattern": {
+              "regexp": "\\[watch\\] build started"
+            },
+            "endsPattern": {
+              "regexp": "\\[watch\\] build finished"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "Lint Types",
+      "type": "shell",
+      "command": "yarn run lint:types",
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      "label": "Lint Types (Watch)",
+      "type": "shell",
+      "isBackground": true,
+      "command": "yarn run lint:types -- --watch",
+      "problemMatcher": ["$tsc-watch"]
+    }
+  ]
+}

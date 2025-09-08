@@ -1,0 +1,38 @@
+{
+  // See https://go.microsoft.com/fwlink/?LinkId=827846 to learn about workspace recommendations.
+  // Extension identifier format: ${publisher}.${name}. Example: vscode.csharp
+
+  // List of extensions which should be recommended for users of this workspace.
+  "recommendations": [
+    // Tailwind CSS Intellisense
+    "bradlc.vscode-tailwindcss",
+    // HTML CSS Support
+    "ecmel.vscode-html-css",
+    // Eslint
+    "dbaeumer.vscode-eslint",
+    // Prettier
+    "esbenp.prettier-vscode",
+    // Copilot
+    "github.copilot",
+    // Copilot Chat
+    "github.copilot-chat",
+    // GitLens
+    "eamodio.gitlens",
+    // Rubocop
+    "lorankloeze.ruby-rubocop-revived",
+    // Ruby LSP
+    "shopify.ruby-extensions-pack",
+    "shopify.ruby-lsp",
+    // Spell check code
+    "streetsidesoftware.code-spell-checker",
+    // Visual Studio IntelliCode
+    "visualstudioexptteam.vscodeintellicode"
+  ],
+  // List of extensions recommended by VS Code that should not be recommended for users of this workspace.
+  "unwantedRecommendations": [
+    // Rails Test Runner - for RSpec
+    "davidpallinder.rails-test-runner",
+    // Solargraph - conflcts with Ruby LSP
+    "castwide.solargraph"
+  ]
+}
