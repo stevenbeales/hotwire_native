@@ -55,7 +55,6 @@ This document provides core principles. For detailed implementation guidance, se
 - **[rails-background-jobs.md](rails-background-jobs.instructions.md)** - Solid Queue configuration
 - **[rails-deployment.md](rails-deployment.instructions.md)** - Kamal deployment guide
 - **[rails-mobile.md](rails-mobile.instructions.md)** - Hotwire Native for mobile apps (optional)
-- **[avo.md](avo.instructions.md)** - Avo instructures for files under app/avo
 
 ## File Organization & Naming
 
