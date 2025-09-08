@@ -15,7 +15,7 @@ class CreateHikeLikes < ActiveRecord::Migration[7.1]
       t.timestamps null: false
     end
 
-    add_index :hike_likes, [:user_id, :hike_id], unique: true
+    add_index :hike_likes, [ :user_id, :hike_id ], unique: true
 
     add_column :hikes, :likes_count, :integer, default: 0, null: false
   end

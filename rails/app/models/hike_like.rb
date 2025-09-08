@@ -10,5 +10,5 @@ class HikeLike < ApplicationRecord
   belongs_to :hike, counter_cache: :likes_count
   belongs_to :user
 
-  validates :user, uniqueness: {scope: :hike}
+  validates :user, uniqueness: { scope: :hike }
 end

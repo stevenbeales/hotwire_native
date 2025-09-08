@@ -17,7 +17,7 @@ module MapsHelper
       latitude + 0.01
     ])
 
-    marker = encode([latitude, longitude])
+    marker = encode([ latitude, longitude ])
 
     "#{base_url}?bbox=#{bounding_box}&layer=mapnik&marker=#{marker}"
   end
